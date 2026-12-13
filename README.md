@@ -8,6 +8,14 @@ An escape-room puzzle box built on Arduino. A player badges in, solves the chall
 | **Hardware** | Arduino Mega 2560 compatible board with an RFID reader, an LCD, an LED matrix, sensors, displays, buttons and a buzzer. |
 | **Code** | The team's code and documents stay private. This page describes the project. |
 
+## My part
+
+Team project, 4 students. My part: budget and component sourcing; building the box (cutting and assembling the cardboard case, mounting and wiring each component); testing each module; a large part of the Arduino code, with help from teammates; improving and polishing the game; reviews; and much of the planning.
+
+![Early sketch of the box](docs/early-sketch.jpg)
+
+*Early sketch of the box*
+
 ## How a game works
 
 1. **Badge in.** The player shows an RFID card. The box identifies the player and starts the timer.
